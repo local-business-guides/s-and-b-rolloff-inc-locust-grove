@@ -52,4 +52,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/s-and-b-rolloff-inc-locust-grove/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/s-and-b-rolloff-inc-locust-grove/news/rss.xml)
-- [Main resource site](https://sb-rolloff-locust-grove-waste.localbusinesses1.chatgpt.site)
+- [Main resource site](https://sb-rolloff-locust-grove-support.localbusinesses1.chatgpt.site)
